@@ -1,2 +1,2 @@
 <h2> Welcome to the Uniteam wiki! </h2>
-Our goal is to create a social media platform focused around video games and connecting gamers so that they can join their friends and play their favourite video games. It will have a format similar to a forum mixed with elements inspired by other social media sites. 
+Our goal is to create a social media platform focused around video games and connecting gamers so that they can join their friends and play their favourite video games. We are developing this social media website because we feel that there is a lack of social media websites for gamers and we aim to fulfill the for that website. This website will have a format similar to a forum mixed with elements inspired by other social media sites. 
