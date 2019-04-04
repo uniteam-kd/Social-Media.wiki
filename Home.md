@@ -1,0 +1,2 @@
+Welcome to the Social-Media wiki!
+Our goal is to create a social media platform focused around video games and connecting gamers so that they can join their friends. It will have a format similar to a forum mixed with elements inspired by twitter. 
