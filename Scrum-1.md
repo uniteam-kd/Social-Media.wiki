@@ -8,4 +8,6 @@ Dylan:
 Combine CSS with Kosei's HTML
 Modify CSS to make the table of posts look better, the layout more functional
 
-Nick:
+Nick: 
+Made a logo for the social media website
+Added the logo onto the website using CSS
