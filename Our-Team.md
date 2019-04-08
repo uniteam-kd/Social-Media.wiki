@@ -3,8 +3,8 @@ Dylan Li
 * Programmer
 
 Kosei
-* Programmer
 * Scrum Master
+* Programmer
 
 Nick
 * Designer
