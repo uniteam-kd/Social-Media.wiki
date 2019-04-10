@@ -4,4 +4,6 @@ Be able to retrieve data from firebase and display on the website.
 Debug.
 
 Nick:
-Add our website logo to the top of our page.
+Added the website logo to the top of our page.
+Changed the tweets function so it shows the user's username rather than their email
+Other quality of life changes
