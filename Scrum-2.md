@@ -5,5 +5,5 @@ Debug.
 
 Nick:
 Added the website logo to the top of our page.
-Changed the tweets function so it shows the user's username rather than their email
-Other quality of life changes
+Changed the tweets function so it shows the user's username rather than their email.
+Other quality of life changes.
