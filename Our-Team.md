@@ -1,11 +1,11 @@
-Dylan Li
+## Dylan Li
 * Product Owner
 * Programmer
 
-Kosei
+## Kosei
 * Scrum Master
 * Programmer
 
-Nick
+## Nick
 * Designer
 * Tester
