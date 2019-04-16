@@ -11,3 +11,4 @@ Like button toggle color
 Bug fixes
 
 Nicholas: 
+Worked to debug some of the code.
