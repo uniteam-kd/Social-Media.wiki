@@ -3,7 +3,9 @@ Prioritized List of User Stories:
 2. Design a user-friendly home page  √
 3. Add username and dates to posts  √
 4. Ability to upload images with comments  √
-5. Like, comment, retweet
-6. Make posts only visible to friends
-7. Show friends list
-8. Direct messaging
+5. Able to change the username
+6. Like, comment, retweet
+7. Make posts only visible to friends
+8. Show friends list
+9. Direct messaging
+10. Changing languages
