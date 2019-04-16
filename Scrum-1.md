@@ -1,3 +1,7 @@
+# Progress
+Created the database and structure
+Designed a user-friendly home page: can be further improved
+****
 ## Kosei:
 Fix bugs
 Upload new code to the repository
