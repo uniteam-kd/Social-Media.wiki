@@ -1,10 +1,10 @@
-Kosei:
+## Kosei:
 
 
-Dylan:
-Attempt to add like counter
+## Dylan:
+Attempt to add like counter* (hard)
 
-Nick:
+## Nick:
 Created links from website to wiki and added a reload button.
 Worked on Like Counter for website.
 Changed parts of the profile feature.
