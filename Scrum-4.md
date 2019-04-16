@@ -5,3 +5,6 @@ Dylan:
 Attempt to add like counter
 
 Nick:
+Created links from website to wiki and added a reload button
+Worked on Like Counter for website
+Changed parts of the profile feature
