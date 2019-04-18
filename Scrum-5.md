@@ -1,8 +1,8 @@
-Kosei:
+## Kosei
 
 
-Dylan:
+## Dylan
 
 
-Nicholas:
-
+## Nicholas
+Changed a feature under the profile tab.
