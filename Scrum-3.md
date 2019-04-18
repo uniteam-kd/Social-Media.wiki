@@ -12,3 +12,4 @@ Bug fixes
 
 ## Nicholas: 
 Worked to debug some of the code.
+Worked with Dylan and Kosei to improve some code.
