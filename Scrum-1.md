@@ -1,6 +1,5 @@
 # Progress
-Created the database and structure
-Designed a user-friendly home page: can be further improved
+Created the database and structure and designed a user-friendly home page: can be further improved
 ****
 ## Kosei:
 Fix bugs
