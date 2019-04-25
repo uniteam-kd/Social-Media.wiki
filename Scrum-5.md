@@ -2,7 +2,7 @@
 
 
 ## Dylan:
-Research on like counters, discussed with Mr. Hoel
+Worked on mobile adaption
 
 ## Nicholas: 
 Changed a feature under the profile tab
