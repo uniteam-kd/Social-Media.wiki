@@ -1,5 +1,5 @@
 ## Kosei:
-
+Added a like value to firebase and tried to add like counter with Dylan.
 
 ## Dylan:
 Attempt to add like counter* (hard)
