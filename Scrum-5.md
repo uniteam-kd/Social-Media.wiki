@@ -6,5 +6,5 @@ Was having a difficult time changing the text in the forms.
 Worked on mobile adaption
 
 ## Nicholas: 
-Changed a feature under the profile tab
+Improved the profile tab
 Helped debug
