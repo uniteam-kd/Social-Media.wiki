@@ -1,5 +1,5 @@
 # Prioritized List of User Stories:
-## 1.Loading Screen
+### 1.Loading Screen
 ## 2.Edit Button to edit comments
 ## 3.Different Logins
 ## 4.Different tabs(Stacking tabs)
