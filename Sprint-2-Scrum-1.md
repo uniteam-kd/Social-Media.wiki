@@ -8,6 +8,6 @@ Kosei:
 <br>
 Completed:<br>
 Kosei:<br>
-1. finished Loading Screen<br>
-2. finished creating tabs<br>
+1. Finished Loading Screen<br>
+2. Finished creating tabs<br>
 3. Made profile tab/home tab/Posting tab<br>
