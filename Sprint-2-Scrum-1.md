@@ -1,3 +1,3 @@
-## Dylan Li
-## Kosei Satoh
-## Nicholas Young
+## Dylan:
+## Kosei:
+## Nick:
