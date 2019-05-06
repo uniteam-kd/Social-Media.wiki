@@ -1,1 +1,3 @@
-![](file:///Users/nicholas.young/Pictures/Photo%20Booth%20Library/Pictures/Photo%20on%202019-05-06%20at%208.37%20AM.jpg)
+## Dylan Li
+## Kosei Satoh
+## Nicholas Young
