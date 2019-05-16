@@ -9,6 +9,7 @@ Kosei:
 Dylan:
 * Fix bugs (dropdown behind other features, unclickable)
 * Improved Timestamps
+<br>
 
 Completed:<br>
 Kosei:<br>
