@@ -6,7 +6,7 @@ Kosei:
 * Work on creating tabs
 * Make profile tab/home tab/Posting tab
 <br>
-Dylan:
+Dylan:<br>
 * Fix bugs (dropdown behind other features, unclickable)
 * Improved Timestamps
 <br>
