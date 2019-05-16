@@ -21,4 +21,4 @@ Dylan:<br>
 1. Bug fixed
 2. Timestamps are now time since post
 <br>
-<img src="Scrum1.jpg"/>
+<img src="https://github.com/uniteam-kd/Social-Media/blob/master/Scrum1.jpg"/>
