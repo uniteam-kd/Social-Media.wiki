@@ -1,4 +1,4 @@
-Sprint 2 Scrum 1;
+Sprint 2 Scrum 3;
 <br>
 Objectives:<br>
 Kosei:
