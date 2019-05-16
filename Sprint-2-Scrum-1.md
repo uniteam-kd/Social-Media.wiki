@@ -5,8 +5,8 @@ Kosei:
 * Work on Loading Screen
 * Work on creating tabs
 * Make profile tab/home tab/Posting tab
-<br>
-Dylan:<br>
+
+Dylan:
 * Fix bugs (dropdown behind other features, unclickable)
 * Improved Timestamps
 <br>
