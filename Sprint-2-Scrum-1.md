@@ -7,8 +7,8 @@ Kosei:
 * Make profile tab/home tab/Posting tab
 <br>
 Dylan:
-** Fix bugs (dropdown behind other features, unclickable)
-** Improved Timestamps
+* Fix bugs (dropdown behind other features, unclickable)
+* Improved Timestamps
 <br>
 
 Completed:<br>
