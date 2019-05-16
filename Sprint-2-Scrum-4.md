@@ -20,4 +20,4 @@ Dylan:<br>
 Blocking Issues:
 Firebase rules must be edited in order to allow updates
 <br>
-<img src="https://github.com/uniteam-kd/Social-Media/blob/master/Scrum1.jpg"/>
+<img src="https://github.com/uniteam-kd/Social-Media/blob/master/Scrum4.jpg"/>
