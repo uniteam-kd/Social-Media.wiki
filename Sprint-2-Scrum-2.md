@@ -2,7 +2,8 @@ Sprint 2 Scrum 2;
 <br>
 Objectives:<br>
 Kosei:
-* 
+* Create new user interactions in the new tabs created
+* Fix the bugs in the new tabs
 
 Dylan:
 * Make table headers to order by name and time
@@ -10,7 +11,8 @@ Dylan:
 
 Completed:<br>
 Kosei:<br>
-1. 
+1. Fixed bugs in the new tabs
+2. Worked on creating new user interaction
 <br>
 
 Dylan:<br>
