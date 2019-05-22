@@ -2,7 +2,8 @@ Sprint 2 Scrum 3;
 <br>
 Objectives:<br>
 Kosei:
-* 
+* Finish the music playlist, to be able to switch the songs
+* Fix bugs for the tabs as it reemerged
 
 Dylan:
 * Organize buttons
@@ -12,7 +13,8 @@ Dylan:
 
 Completed:<br>
 Kosei:<br>
-1. 
+1. Fixed the bugs in the tabs
+2. Deleted a few tabs due to bugs
 
 Dylan:<br>
 1. Buttons aligned
