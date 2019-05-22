@@ -4,6 +4,7 @@ Objectives:<br>
 Kosei:
 * Create new user interactions in the new tabs created
 * Fix the bugs in the new tabs
+* Create a music player and playlist for users to listen to music
 
 Dylan:
 * Make table headers to order by name and time
@@ -13,6 +14,7 @@ Completed:<br>
 Kosei:<br>
 1. Fixed bugs in the new tabs
 2. Worked on creating new user interaction
+3. Finished creating a music player but still working on the playlist
 <br>
 
 Dylan:<br>
