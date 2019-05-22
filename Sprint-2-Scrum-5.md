@@ -1,1 +1,24 @@
-a
+Sprint 2 Scrum 5;
+<br>
+Objectives:<br>
+Kosei:
+* Finish the Playlist
+* Make the audio page pleasing
+
+Dylan:
+* Finish edit button
+* Improve div header
+<br>
+
+Completed:<br>
+Kosei:<br>
+1. Finished the playlist with various songs able to switch between them
+2. Added more songs to the playlist
+
+Dylan:<br>
+1. 
+<br>
+
+Blocking Issues:
+1. 
+<br>
