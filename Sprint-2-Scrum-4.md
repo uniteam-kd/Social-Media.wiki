@@ -2,7 +2,7 @@ Sprint 2 Scrum 4;
 <br>
 Objectives:<br>
 Kosei:
-* 
+* Continue making the playlist
 
 Dylan:
 * Finish edit button
@@ -18,6 +18,7 @@ Dylan:<br>
 <br>
 
 Blocking Issues:
-Firebase rules must be edited in order to allow updates
+1. Firebase rules must be edited in order to allow updates
+2. Difficult to change the source of the music player to change the songs in the playlist
 <br>
 <img src="https://github.com/uniteam-kd/Social-Media/blob/master/Scrum4.jpg"/>
