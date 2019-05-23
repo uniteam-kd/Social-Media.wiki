@@ -5,7 +5,7 @@ Kosei:
 * 
 
 Dylan:
-* 
+* Finish Edit and Delete button
 
 Nicholas:
 * Work on Wiki
