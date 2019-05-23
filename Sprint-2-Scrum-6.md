@@ -5,10 +5,10 @@ Kosei:
 * 
 
 Dylan:
-* Finish Edit and Delete button
+* Finish the Edit and Delete buttons
 
 Nicholas:
-* Work on Wiki
+* Work on the Wiki
 <br>
 
 Completed:<br>
