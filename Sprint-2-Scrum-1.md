@@ -9,6 +9,9 @@ Kosei:
 Dylan:
 * Fix bugs (dropdown behind other features, unclickable)
 * Improved Timestamps
+
+Nicholas:
+* Work on Wiki
 <br>
 
 Completed:<br>
