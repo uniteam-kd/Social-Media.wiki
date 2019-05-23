@@ -7,6 +7,9 @@ Kosei:
 Dylan:
 * Finish edit button
 * Improve div header
+
+Nicholas:
+* Work on Wiki
 <br>
 
 Completed:<br>
