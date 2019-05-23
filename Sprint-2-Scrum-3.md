@@ -9,6 +9,9 @@ Dylan:
 * Organize buttons
 * Combine code
 * Start edit and delete post
+
+Nicholas:
+* Work on Wiki
 <br>
 
 Completed:<br>
