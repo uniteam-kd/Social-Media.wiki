@@ -8,6 +8,9 @@ Kosei:
 
 Dylan:
 * Make table headers to order by name and time
+
+Nicholas:
+* Work on Wiki
 <br>
 
 Completed:<br>
