@@ -8,6 +8,7 @@ Kosei:
 Dylan:
 * Finish edit and delete button
 * Improve div header
+* Add bio in profile
 
 Nicholas:
 * Help Dylan and Kosei
