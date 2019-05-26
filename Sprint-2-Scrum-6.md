@@ -26,3 +26,4 @@ Dylan:<br>
 Blocking Issues:
 1. 
 <br>
+<img src="https://github.com/uniteam-kd/Social-Media/blob/master/Scrum6.jpg"/>
