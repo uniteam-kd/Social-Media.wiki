@@ -2,10 +2,14 @@ Sprint 2 Scrum 5;
 <br>
 Objectives:<br>
 Kosei:
-* 
+* Add more themes
+* Add more login methods
 
 Dylan:
-* Finish the Edit and Delete buttons
+* Improve chronological ordering
+* Fix Bugs
+* Work on like buttons + counter
+* Improve profile page
 
 Nicholas:
 * Work on the Wiki
@@ -16,7 +20,7 @@ Kosei:<br>
 1. 
 
 Dylan:<br>
-1. 
+1. Finished all scrum goals
 <br>
 
 Blocking Issues:
