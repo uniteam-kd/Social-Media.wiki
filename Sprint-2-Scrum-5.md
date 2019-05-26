@@ -6,7 +6,7 @@ Kosei:
 * Make the audio page pleasing
 
 Dylan:
-* Finish edit button
+* Finish edit and delete button
 * Improve div header
 
 Nicholas:
@@ -20,7 +20,7 @@ Kosei:<br>
 2. Added more songs to the playlist
 
 Dylan:<br>
-1. 
+1. Completed edit and delete button
 <br>
 
 Blocking Issues:
