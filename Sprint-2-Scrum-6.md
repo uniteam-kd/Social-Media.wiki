@@ -3,6 +3,7 @@ Sprint 2 Scrum 5;
 Objectives:<br>
 Kosei:
 * Add more themes
+* Added changing font colors
 * Add more login methods
 
 Dylan:
@@ -17,7 +18,10 @@ Nicholas:
 
 Completed:<br>
 Kosei:<br>
-1. 
+1. Finished Implementing Twitter login
+2. Was Close to finishing GitHub login but could not finish in time
+3. Added Several new themes to the page
+4. Added a color change for the words
 
 Dylan:<br>
 1. Finished all scrum goals
