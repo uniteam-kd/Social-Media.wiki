@@ -3,6 +3,7 @@ Sprint 2 Scrum 4;
 Objectives:<br>
 Kosei:
 * Continue making the playlist
+* Bug fixing for the tabs
 
 Dylan:
 * Finish edit button
@@ -14,7 +15,7 @@ Nicholas:
 
 Completed:<br>
 Kosei:<br>
-1. 
+1. Completed bug fix in tabs due to a syntax error from me not adding a comma
 
 Dylan:<br>
 1. 
