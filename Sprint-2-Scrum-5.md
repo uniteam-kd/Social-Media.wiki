@@ -4,6 +4,7 @@ Objectives:<br>
 Kosei:
 * Finish the Playlist
 * Make the audio page pleasing
+* Start on making a new login method
 
 Dylan:
 * Finish edit and delete button
@@ -25,6 +26,6 @@ Dylan:<br>
 <br>
 
 Blocking Issues:
-1. 
+1. Making a new login method was difficult due to little resources
 <br>
 <img src="https://github.com/uniteam-kd/Social-Media/blob/master/Scrum5.jpg"/>
