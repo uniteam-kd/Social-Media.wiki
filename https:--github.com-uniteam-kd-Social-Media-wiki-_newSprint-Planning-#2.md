@@ -5,6 +5,7 @@ As a frequent user, I want to be welcomed with a nice loading screen
 As a fast typer, I want to be able to correct or delete any mistakes in my posts when speed posting
 ##### 3.Different logins
 As a Yahoo! enthusiast, I want to login using Yahoo! not Google
+As a GitHub coder, want to work on login with GitHub as well
 ##### 4.Different tabs(Stacking tabs)
 As an organized person, I want to keep my tabs in order with everything where it should be
 ##### 5.Better timestamps
