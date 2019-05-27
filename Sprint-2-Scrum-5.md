@@ -5,6 +5,7 @@ Kosei:
 * Finish the Playlist
 * Make the audio page pleasing
 * Start on making a new login method
+* Make localhost work
 
 Dylan:
 * Finish edit and delete button
@@ -20,6 +21,7 @@ Completed:<br>
 Kosei:<br>
 1. Finished the playlist with various songs able to switch between them
 2. Added more songs to the playlist
+3. The local host worked by deleted un-needed code because there was too much to load
 
 Dylan:<br>
 1. Completed edit and delete button
