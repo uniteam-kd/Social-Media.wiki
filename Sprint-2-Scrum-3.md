@@ -16,7 +16,7 @@ Nicholas:
 
 Completed:<br>
 Kosei:<br>
-1. Fixed the bugs in the tabs
+1. Fixed the bugs in website
 2. Deleted a few tabs due to bugs
 
 Dylan:<br>
